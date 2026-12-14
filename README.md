@@ -48,6 +48,7 @@ Press the **selector knob** to open the settings menu on the display.
 * The gerbers are in map 'pcb', also the bill of materials.
 * The scheme is in 'images', also a photo of the dial switch.
 * A casing, consisting of two parts, is in map 'casing'.
+* You might combine the trainer with my 3D printed morse straight key: https://www.crealitycloud.com/nl/user/@user8007130711/model
 
 ### Translating
 * Change the three lists of 100 words (3, 5 or 7 characters) in WordPicker.cpp to the language you want. Also, the 'what-to-do' in main.cpp and translate the two settings menu in SettingsUI.cpp.
