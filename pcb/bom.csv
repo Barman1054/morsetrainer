@@ -1,0 +1,13 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C3",C_Disc_D3.8mm_W2.6mm_P2.50mm,2,100nF,
+C2,CP_Radial_D7.5mm_P2.50mm,1,220 uF,
+DS1,TFT_boven_print,1,DISPLAY,
+J4,Connector_Audio_PJ-324M,1,Key In,
+J5,Connector_Audio_PJ-324M,1,Headphone,
+JP1,PinHeader_1x02_P2.54mm_Vertical,1,Jumper_2_Open,
+Q1,TO-92_Inline,1,BC547,
+"R1, R2",R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,2,1k,
+"R3, R6",R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,2,10k,
+RV1,DialPotmeter,1,5k,
+SW2,thumbwheelToggleSwitch,1,thumbwheelToggleSwitch,
+U1,ESP32-S3-SuperMini,1,ESP32-S3-SuperMini,
