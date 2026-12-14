@@ -43,3 +43,8 @@ Press the **selector knob** to open the settings menu on the display.
 * **Whole word:** When enabled, you hear the Morse code for all letters in the exercise at once before keying them back character by character.
 * **Morse WPM:** Sets the speed (Words Per Minute) at which characters are played and must be keyed.
 * **Defaults:** Resets all settings back to factory defaults.
+
+### Scheme, PCB and housing
+* The gerbers are in map 'pcb', also the bill of materials.
+* The scheme is in 'images', also a photo of the dial switch.
+* A casing, consisting of two parts, is in map 'casing'.
